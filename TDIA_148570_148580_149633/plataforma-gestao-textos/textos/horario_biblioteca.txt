@@ -1,5 +1,0 @@
-Horário da biblioteca
-
-A biblioteca abre às 9h e fecha às 20h.
-Ao sábado abre às 10h e fecha às 13h.
-Para levar livros para casa é preciso mostrar o cartão de estudante.
