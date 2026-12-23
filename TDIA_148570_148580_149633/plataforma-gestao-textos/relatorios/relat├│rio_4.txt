@@ -1,0 +1,13 @@
+--- RELATÓRIO DO TEXTO ---
+Nome do ficheiro: trabalho_grupo.txt
+ID: 4
+Título: Trabalho de grupo
+Tamanho: 194 caracteres
+
+Palavras proibidas (título e corpo):
+- Nenhuma
+
+Análise de sentimento:
+- Título: Neutro (0)
+- Corpo: Positivo (1)
+- Total: Positivo (1)
